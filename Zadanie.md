@@ -1,0 +1,2 @@
+**Oficiálne zadanie**: 
+Na stránkach [www.hcsparta.cz](http://www.hcsparta.cz/zapas.asp) je možné získať dáta v rozumnom formáte, ktorý je možný strojovo spracovávať. Na základe týchto dát vytvorte webový portál na ktorom bude možné prechádzať štatistiky o hráčoch, spolu s ich filtrovaním podľa viacerých podmienok (napr. štatistiky len proti konkrétnemu týmu). 
