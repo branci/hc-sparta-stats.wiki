@@ -1,1 +1,2 @@
-1. ![](/home/pedro1/Desktop/Hokejisti.jpg)
+
+/home/pedro1/Desktop/Hokejisti.jpg
