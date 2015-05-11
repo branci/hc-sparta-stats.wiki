@@ -1,1 +1,1 @@
-/home/pedro1/Desktop/Hokejisti.jpg
+![](https://www.dropbox.com/s/nh2ognym0hddqkv/Hokejisti.jpg?dl=0)
