@@ -1,1 +1,1 @@
-![ScreenShot](https://www.dropbox.com/s/nh2ognym0hddqkv/Hokejisti.jpg?dl=0)
+![ScreenShot](https://github.com/branci/hc-sparta-stats/blob/master/Hokejisti.jpg)
