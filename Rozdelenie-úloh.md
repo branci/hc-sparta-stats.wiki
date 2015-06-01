@@ -9,4 +9,4 @@ _______________________
 Správa SQL databázy, vytvorenie relácii medzi získanými údajmi o hráčoch, prevod HTML údajov do SQL databázy, parsovanie údajov
 _______________________
 ### Michal Savčinský 
-Spracovanie údajov a vytvorenie metód na získanie dát z DB, výstup na HTML stránku, frontend
+Spracovanie údajov a vytvorenie metód na získanie dát z DB, výstup na HTML stránku
